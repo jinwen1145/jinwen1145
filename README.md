@@ -1,5 +1,4 @@
-## Hi there 👋
-
+<img align="right" src="image.webp" width="110" alt="Thumbs-up cat">
 <!--
 **jinwen1145/jinwen1145** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
